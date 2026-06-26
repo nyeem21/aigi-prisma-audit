@@ -51,9 +51,11 @@ PASS: 168 = 7 META + 68 excluded + 93 included; included split 78+10+5; exclusio
 ```
 
 ## Suggested citation
-
-Use the Zenodo DOI after archiving this repository as a release. Until then, cite the manuscript and this GitHub repository URL.
+```text
+DOI: https://doi.org/10.5281/zenodo.20915448
+```
 
 ## License
 
 The ledger data and documentation are released under CC BY 4.0 unless your institution or publisher requires a different license.
+
