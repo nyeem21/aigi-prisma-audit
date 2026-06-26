@@ -1,0 +1,30 @@
+% PRISMA-informed downstream accountability flow -- public release v1
+% Counts are exact from the canonical audited BibTeX file and preserved eligibility ledgers.
+\documentclass[tikz,border=4mm]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,arrows.meta,positioning,fit,backgrounds}
+\definecolor{colID}{HTML}{2196F3}
+\definecolor{colSC}{HTML}{4CAF50}
+\definecolor{colFT}{HTML}{FF9800}
+\definecolor{colIN}{HTML}{9C27B0}
+\definecolor{colEX}{HTML}{F44336}
+\definecolor{colMT}{HTML}{607D8B}
+\tikzset{
+  prismabox/.style={draw, rounded corners=3pt, minimum width=7.5cm, minimum height=1.1cm, align=center, font=\small, text width=7.2cm, inner sep=4pt},
+  exclbox/.style={draw, rounded corners=3pt, minimum width=5.5cm, minimum height=1.0cm, align=left, font=\footnotesize, text width=5.3cm, inner sep=4pt, fill=colEX!10, draw=colEX},
+  metabox/.style={draw, rounded corners=3pt, minimum width=5.5cm, minimum height=0.9cm, align=left, font=\footnotesize, text width=5.3cm, inner sep=4pt, fill=colMT!10, draw=colMT},
+  arr/.style={-{Stealth[length=4pt]}, thick}, brr/.style={-{Stealth[length=4pt]}, thick, colEX},
+}
+\begin{document}
+\begin{tikzpicture}[node distance=1.4cm and 2.0cm]
+\node[prismabox, fill=colID!12, draw=colID] (ID) {\textbf{Canonical audited BibTeX library}\\ $N=168$ unique entries};
+\node[metabox, right=2.2cm of ID] (META) {\textcolor{colMT}{\textbf{META refs ($n=7$)}}\\ Methodology/reporting references; outside detector screening};
+\node[prismabox, fill=colSC!12, draw=colSC, below=of ID] (SC) {\textbf{Detector-screened records}\\ $N=161$ $(168-7)$};
+\node[prismabox, fill=colFT!12, draw=colFT, below=of SC] (FT) {\textbf{Full-text eligibility ledger}\\ one final code per screened record};
+\node[exclbox, right=2.2cm of FT] (EXCL) {\textcolor{colEX}{\textbf{Excluded ($n=68$)}}\\ EXCL\_A: 19; EXCL\_B: 22; EXCL\_C: 8; EXCL\_D: 13; EXCL\_F: 6};
+\node[prismabox, fill=colIN!12, draw=colIN, below=of FT] (INC) {\textbf{Included in synthesis}\\ $N=93$};
+\node[exclbox, right=2.2cm of INC, fill=colIN!10, draw=colIN] (INCBREAK) {\textcolor{colIN}{\textbf{Breakdown}}\\ INC\_CORE: 78; INC\_BM: 10; INC\_CTX: 5};
+\draw[arr] (ID) -- node[left, font=\tiny]{$-7$} (SC); \draw[arr] (SC) -- (FT); \draw[arr] (FT) -- node[left, font=\tiny]{$-68$} (INC); \draw[brr] (ID) -- (META); \draw[brr] (FT) -- (EXCL); \draw[arr, colIN] (INC) -- (INCBREAK);
+\node[below=0.5cm of INC, font=\scriptsize\itshape, text width=13cm, align=center] {Downstream PRISMA accountability flow. Counts are exact from the canonical audited BibTeX file and preserved eligibility ledgers. Balance: $7+68+93=168$.};
+\end{tikzpicture}
+\end{document}

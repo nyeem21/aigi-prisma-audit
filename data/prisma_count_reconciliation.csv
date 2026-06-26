@@ -1,0 +1,14 @@
+Item,Count,Source,Check
+Canonical BibTeX entries,168,aigi_review_PRISMA_audited.bib,unique keys verified
+META references,7,prisma_meta_refs.csv,outside detector screening
+Screened records,161,prisma_fulltext_eligibility.csv,168 - 7 = 161
+Excluded records,68,prisma_fulltext_excluded.csv,19+22+8+13+6 = 68
+Included records,93,prisma_included_ledger.csv,78+10+5 = 93
+Excluded: EXCL_A,19,prisma_fulltext_excluded.csv,subcount
+Excluded: EXCL_B,22,prisma_fulltext_excluded.csv,subcount
+Excluded: EXCL_C,8,prisma_fulltext_excluded.csv,subcount
+Excluded: EXCL_D,13,prisma_fulltext_excluded.csv,subcount
+Excluded: EXCL_F,6,prisma_fulltext_excluded.csv,subcount
+Included: INC_BM,10,prisma_included_ledger.csv,subcount
+Included: INC_CORE,78,prisma_included_ledger.csv,subcount
+Included: INC_CTX,5,prisma_included_ledger.csv,subcount

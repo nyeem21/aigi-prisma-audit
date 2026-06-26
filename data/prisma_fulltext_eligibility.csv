@@ -1,0 +1,169 @@
+#,BibTeX_Key,PRISMA_Code,Decision,Role,Evidence_Source,Audit_Date
+1,moher2009prisma,META,METHODOLOGY_REFERENCE_NOT_SCREENED_FOR_DETECTION_CRITERIA,PRISMA/QA methodology - not screened for detection criteria,prisma_meta_refs.csv; canonical audited BibTeX file,2026-06-25
+2,page2021prisma,META,METHODOLOGY_REFERENCE_NOT_SCREENED_FOR_DETECTION_CRITERIA,PRISMA/QA methodology - not screened for detection criteria,prisma_meta_refs.csv; canonical audited BibTeX file,2026-06-25
+3,guyatt2011grade,META,METHODOLOGY_REFERENCE_NOT_SCREENED_FOR_DETECTION_CRITERIA,PRISMA/QA methodology - not screened for detection criteria,prisma_meta_refs.csv; canonical audited BibTeX file,2026-06-25
+4,whiting2011quadas2,META,METHODOLOGY_REFERENCE_NOT_SCREENED_FOR_DETECTION_CRITERIA,PRISMA/QA methodology - not screened for detection criteria,prisma_meta_refs.csv; canonical audited BibTeX file,2026-06-25
+5,altman2011confidence,META,METHODOLOGY_REFERENCE_NOT_SCREENED_FOR_DETECTION_CRITERIA,PRISMA/QA methodology - not screened for detection criteria,prisma_meta_refs.csv; canonical audited BibTeX file,2026-06-25
+6,kitchenham2007guidelines,META,METHODOLOGY_REFERENCE_NOT_SCREENED_FOR_DETECTION_CRITERIA,PRISMA/QA methodology - not screened for detection criteria,prisma_meta_refs.csv; canonical audited BibTeX file,2026-06-25
+7,tricco2018prismascr,META,METHODOLOGY_REFERENCE_NOT_SCREENED_FOR_DETECTION_CRITERIA,PRISMA/QA methodology - not screened for detection criteria,prisma_meta_refs.csv; canonical audited BibTeX file,2026-06-25
+8,bansal2019reliance,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+9,biggio2018wildpatterns,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+10,chesney2019deepfakes,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+11,doshivelez2017towards,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+12,goodfellow2015explaining,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+13,green1966signal,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+14,ha2018worldmodels,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+15,hendrycks2017baseline,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+16,huang2011adversarial,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+17,krizhevsky2017imagenet,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+18,lipton2018mythos,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+19,poor1994detection,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+20,recht2019imagenetv2,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+21,ribeiro2016lime,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+22,rossler2019faceforensics,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+23,selvaraju2017gradcam,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+24,vincent2008dae,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+25,west2019deepfakespolicy,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+26,zhang2019artifacts,EXCL_A,EXCLUDE,Pre-2020; outside temporal scope,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+27,ahmed2025visual,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+28,babaei2025generativeai,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+29,farid2022deepfakes,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+30,ghiurau2025synthetic,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+31,gong2024survey,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+32,khan2023deepfakegeneralisation,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+33,khan2025multimediasurvey,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+34,khan2025unmasking,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+35,lin2024survey,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+36,liu2025review,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+37,mahara2026methods,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+38,malik2022deepfake,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+39,mirsky2021creation,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+40,naitali2023attacks,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+41,nguyen2022deeplearning,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+42,nguyen2024vit,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+43,pei2026deepfake,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+44,singh2025deceptions,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+45,tariang2024synthetic,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+46,verdoliva2020media,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+47,xu2025aigcforensics,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+48,zou2025aigmsurvey,EXCL_B,EXCLUDE,Survey/review/overview,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+49,c2pa2022spec,EXCL_C,EXCLUDE,Watermarking/attribution/provenance,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+50,cao2025watermarking,EXCL_C,EXCLUDE,Watermarking/attribution/provenance,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+51,guo2026passivewatermark,EXCL_C,EXCLUDE,Watermarking/attribution/provenance,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+52,khoo2022attribution,EXCL_C,EXCLUDE,Watermarking/attribution/provenance,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+53,sha2023defake,EXCL_C,EXCLUDE,Watermarking/attribution/provenance,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+54,sha2024zerofake,EXCL_C,EXCLUDE,Watermarking/attribution/provenance,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+55,wang2023did,EXCL_C,EXCLUDE,Watermarking/attribution/provenance,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+56,wang2026attributionretrieval,EXCL_C,EXCLUDE,Watermarking/attribution/provenance,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+57,cao2025practical,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+58,chandra2026deepfakeeval,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+59,dolhansky2020dfdc,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+60,du2020towards,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+61,ebrahimi2026detectzoo,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+62,heidari2024blockchain,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+63,khormali2024graphtransformer,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+64,li2020celebdf,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+65,liu2020gram,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+66,seraj2024domainadaptation,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+67,wang2025dfbench,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+68,zhang2026textfake,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+69,zhou2024openset,EXCL_D,EXCLUDE,Video/face/audio/multimodal,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+70,arrieta2020xai,EXCL_F,EXCLUDE,General ML/XAI background only,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+71,geirhos2020shortcut,EXCL_F,EXCLUDE,General ML/XAI background only,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+72,huang2024asap,EXCL_F,EXCLUDE,General ML/XAI background only,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+73,lai2021humanai,EXCL_F,EXCLUDE,General ML/XAI background only,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+74,scholkopf2022causality,EXCL_F,EXCLUDE,General ML/XAI background only,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+75,taori2020measuring,EXCL_F,EXCLUDE,General ML/XAI background only,prisma_fulltext_excluded.csv; canonical audited BibTeX file,2026-06-25
+76,ho2020ddpm,INC_CTX,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+77,radford2021clip,INC_CTX,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+78,rombach2022ldm,INC_CTX,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+79,song2021scorebased,INC_CTX,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+80,song2023consistency,INC_CTX,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+81,dellanna2025truefake,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+82,gushchin2026ntire,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+83,li2025aigibench,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+84,li2025rrbench,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+85,pantsios2026automated,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+86,pellegrini2025aigenbench,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+87,rajan2025aligned,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+88,ren2026opensourcebenchmark,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+89,yan2023deepfakebench,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+90,zhu2023genimage,INC_BM,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+91,abdullah2026tap,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+92,betser2026clide,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+93,cai2025generalizable,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+94,cappelletti2024adapt,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+95,cazenavette2024fakeinversion,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+96,chen2024drct,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+97,choi2024hfi,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+98,choi2025warpad,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+99,choi2026debiased,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+100,chu2025fire,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+101,corvi2023detection,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+102,corvi2023intriguing,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+103,cozzolino2024clip,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+104,cozzolino2024zeroshot,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+105,dhakal2026simlbr,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+106,epstein2023online,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+107,fang2025forensicmoe,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+108,fei2026generativesignatures,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+109,frank2020leveraging,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+110,gong2026crossmodal,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+111,gragnaniello2021aregan,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+112,grommelt2025fakeorjpeg,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+113,guarnera2024mastering,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+114,guillaro2025bfree,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+115,he2024rigid,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+116,he2025gptforensics,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+117,he2026arbitrarydata,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+118,hu2026saido,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+119,huang2025deua,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+120,huang2026intermediate,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+121,huang2026realign,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+122,ji2026locatethenexamine,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+123,jia2025secret,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+124,jia2026coda,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+125,jiang2026eires,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+126,kang2025legion,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+127,karageorgiou2025spai,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+128,li2025noise,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+129,li2026iapl,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+130,li2026phase,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+131,liang2025denoisingtrajectory,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+132,liang2026aifo,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+133,lin2026simplicityprevails,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+134,liu2024fatformer,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+135,luo2024lare2,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+136,ojha2023towards,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+137,park2025community,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+138,qi2026difference,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+139,qin2026generatoraware,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+140,qu2026dinomac,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+141,rajan2025staypositive,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+142,ricker2022diffusiondeepfakes,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+143,ricker2024aeroblade,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+144,sonoda2026efficient,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+145,tan2023lgrad,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+146,tan2024freqnet,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+147,tan2024npr,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+148,wang2020cnn,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+149,wang2023dire,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+150,wang2026generalizable,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+151,wang2026ppmclip,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+152,wu2025fsd,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+153,yan2023ucf,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+154,yan2025nsnet,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+155,yan2025sanity,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+156,yang2025d3,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+157,yao2026leveraging,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+158,yuan2025mlep,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+159,yumlembam2025uncertainty,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+160,zhang2025d3qe,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+161,zhang2025vibnet,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+162,zheng2024breaking,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+163,zhong2023patchcraft,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+164,zhong2025beyondgeneration,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+165,zhong2026metadata,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+166,zhou2025aigiholmes,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+167,zhou2026effort,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25
+168,zhou2026forensicconcept,INC_CORE,INCLUDE,INCLUDE,prisma_included_ledger.csv; canonical audited BibTeX file,2026-06-25

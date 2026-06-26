@@ -1,0 +1,69 @@
+#,BibTeX_Key,Exclusion_Code,Exclusion_Reason,Audit_Date
+1,bansal2019reliance,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+2,biggio2018wildpatterns,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+3,chesney2019deepfakes,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+4,doshivelez2017towards,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+5,goodfellow2015explaining,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+6,green1966signal,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+7,ha2018worldmodels,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+8,hendrycks2017baseline,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+9,huang2011adversarial,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+10,krizhevsky2017imagenet,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+11,lipton2018mythos,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+12,poor1994detection,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+13,recht2019imagenetv2,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+14,ribeiro2016lime,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+15,rossler2019faceforensics,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+16,selvaraju2017gradcam,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+17,vincent2008dae,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+18,west2019deepfakespolicy,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+19,zhang2019artifacts,EXCL_A,Pre-2020; outside temporal scope,2026-06-25
+20,ahmed2025visual,EXCL_B,Survey/review/overview,2026-06-25
+21,babaei2025generativeai,EXCL_B,Survey/review/overview,2026-06-25
+22,farid2022deepfakes,EXCL_B,Survey/review/overview,2026-06-25
+23,ghiurau2025synthetic,EXCL_B,Survey/review/overview,2026-06-25
+24,gong2024survey,EXCL_B,Survey/review/overview,2026-06-25
+25,khan2023deepfakegeneralisation,EXCL_B,Survey/review/overview,2026-06-25
+26,khan2025multimediasurvey,EXCL_B,Survey/review/overview,2026-06-25
+27,khan2025unmasking,EXCL_B,Survey/review/overview,2026-06-25
+28,lin2024survey,EXCL_B,Survey/review/overview,2026-06-25
+29,liu2025review,EXCL_B,Survey/review/overview,2026-06-25
+30,mahara2026methods,EXCL_B,Survey/review/overview,2026-06-25
+31,malik2022deepfake,EXCL_B,Survey/review/overview,2026-06-25
+32,mirsky2021creation,EXCL_B,Survey/review/overview,2026-06-25
+33,naitali2023attacks,EXCL_B,Survey/review/overview,2026-06-25
+34,nguyen2022deeplearning,EXCL_B,Survey/review/overview,2026-06-25
+35,nguyen2024vit,EXCL_B,Survey/review/overview,2026-06-25
+36,pei2026deepfake,EXCL_B,Survey/review/overview,2026-06-25
+37,singh2025deceptions,EXCL_B,Survey/review/overview,2026-06-25
+38,tariang2024synthetic,EXCL_B,Survey/review/overview,2026-06-25
+39,verdoliva2020media,EXCL_B,Survey/review/overview,2026-06-25
+40,xu2025aigcforensics,EXCL_B,Survey/review/overview,2026-06-25
+41,zou2025aigmsurvey,EXCL_B,Survey/review/overview,2026-06-25
+42,c2pa2022spec,EXCL_C,Watermarking/attribution/provenance,2026-06-25
+43,cao2025watermarking,EXCL_C,Watermarking/attribution/provenance,2026-06-25
+44,guo2026passivewatermark,EXCL_C,Watermarking/attribution/provenance,2026-06-25
+45,khoo2022attribution,EXCL_C,Watermarking/attribution/provenance,2026-06-25
+46,sha2023defake,EXCL_C,Watermarking/attribution/provenance,2026-06-25
+47,sha2024zerofake,EXCL_C,Watermarking/attribution/provenance,2026-06-25
+48,wang2023did,EXCL_C,Watermarking/attribution/provenance,2026-06-25
+49,wang2026attributionretrieval,EXCL_C,Watermarking/attribution/provenance,2026-06-25
+50,cao2025practical,EXCL_D,Video/face/audio/multimodal,2026-06-25
+51,chandra2026deepfakeeval,EXCL_D,Video/face/audio/multimodal,2026-06-25
+52,dolhansky2020dfdc,EXCL_D,Video/face/audio/multimodal,2026-06-25
+53,du2020towards,EXCL_D,Video/face/audio/multimodal,2026-06-25
+54,ebrahimi2026detectzoo,EXCL_D,Video/face/audio/multimodal,2026-06-25
+55,heidari2024blockchain,EXCL_D,Video/face/audio/multimodal,2026-06-25
+56,khormali2024graphtransformer,EXCL_D,Video/face/audio/multimodal,2026-06-25
+57,li2020celebdf,EXCL_D,Video/face/audio/multimodal,2026-06-25
+58,liu2020gram,EXCL_D,Video/face/audio/multimodal,2026-06-25
+59,seraj2024domainadaptation,EXCL_D,Video/face/audio/multimodal,2026-06-25
+60,wang2025dfbench,EXCL_D,Video/face/audio/multimodal,2026-06-25
+61,zhang2026textfake,EXCL_D,Video/face/audio/multimodal,2026-06-25
+62,zhou2024openset,EXCL_D,Video/face/audio/multimodal,2026-06-25
+63,arrieta2020xai,EXCL_F,General ML/XAI background only,2026-06-25
+64,geirhos2020shortcut,EXCL_F,General ML/XAI background only,2026-06-25
+65,huang2024asap,EXCL_F,General ML/XAI background only,2026-06-25
+66,lai2021humanai,EXCL_F,General ML/XAI background only,2026-06-25
+67,scholkopf2022causality,EXCL_F,General ML/XAI background only,2026-06-25
+68,taori2020measuring,EXCL_F,General ML/XAI background only,2026-06-25
