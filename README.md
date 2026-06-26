@@ -2,7 +2,7 @@
 
 This repository contains the public PRISMA audit package for the manuscript:
 
-**What Makes AI-Generated Images Detectable? A PRISMA-Informed Systematic Review of Signal Hierarchy, Low-Resource Generalisation, and Detector Lifespan in Open-World Forensics**
+**AI-Generated Image Detectability: Signal Hierarchy, Low-Resource Generalisation, and Lifespan, and Detector Lifespan in Open-World Forensics**
 
 Author: Hussain Nyeem
 
