@@ -1,1 +1,4 @@
-path	line	pattern	context
+check	status	note
+text_marker_scan	PASS	No release-marker or drafting-tool phrases found in public prose files.
+root_layout	PASS	ZIP root is aigi-prisma-audit/.
+data_split	PASS	PRISMA and dual_screening data/docs are separated under v19_dual_screening/.

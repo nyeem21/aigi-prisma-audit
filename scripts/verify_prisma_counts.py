@@ -1,31 +1,58 @@
 #!/usr/bin/env python3
-"""Verify downstream PRISMA count chain for the public audit package."""
-import csv, re
-from collections import Counter
+"""Verify the locked V19 PRISMA count chain."""
 from pathlib import Path
-root = Path(__file__).resolve().parents[1]
+import csv
+from collections import Counter
 
-def read_csv(name):
-    with open(root / 'data' / name, newline='', encoding='utf-8') as f:
+ROOT = Path(__file__).resolve().parents[1]
+BASE = ROOT / "v19_dual_screening"
+
+def read_csv(path):
+    with path.open(newline="", encoding="utf-8-sig") as f:
         return list(csv.DictReader(f))
 
-bib = (root / 'data' / 'aigi_review_PRISMA_audited.bib').read_text(encoding='utf-8')
-keys = re.findall(r'^@\w+\s*\{\s*([^,]+),', bib, flags=re.M)
-dups = [k for k, c in Counter(keys).items() if c > 1]
-elig = read_csv('prisma_fulltext_eligibility.csv')
-meta = read_csv('prisma_meta_refs.csv')
-exc = read_csv('prisma_fulltext_excluded.csv')
-inc = read_csv('prisma_included_ledger.csv')
-qa = read_csv('prisma_quality_appraisal.csv')
-assert len(keys) == 168, f'BibTeX entry count mismatch: {len(keys)}'
-assert not dups, f'Duplicate BibTeX keys: {dups}'
-assert len(elig) == 168, f'Eligibility count mismatch: {len(elig)}'
-assert len(meta) == 7, f'META count mismatch: {len(meta)}'
-assert len(exc) == 68, f'Excluded count mismatch: {len(exc)}'
-assert len(inc) == 93, f'Included count mismatch: {len(inc)}'
-assert len(qa) == 93, f'QA count mismatch: {len(qa)}'
-inc_counts = Counter(row['Category'] for row in inc)
-exc_counts = Counter(row['Exclusion_Code'] for row in exc)
-assert inc_counts == Counter({'INC_CORE':78, 'INC_BM':10, 'INC_CTX':5}), inc_counts
-assert exc_counts == Counter({'EXCL_B':22, 'EXCL_A':19, 'EXCL_D':13, 'EXCL_C':8, 'EXCL_F':6}), exc_counts
-print('PASS: 168 = 7 META + 68 excluded + 93 included; included split 78+10+5; exclusion split 19+22+8+13+6.')
+def main():
+    master = read_csv(BASE / "data/prisma/prisma_master_ledger_v19.csv")
+    included = read_csv(BASE / "data/prisma/included_ledger_v19.csv")
+    excluded = read_csv(BASE / "data/prisma/excluded_ledger_v19.csv")
+    eligibility = read_csv(BASE / "data/dual_screening/eligibility_ledger_v19.csv")
+
+    categories = Counter(r["Category"] for r in master)
+    inc_roles = Counter(r["Final_Role"] for r in included)
+    excl_codes = Counter(r["Exclusion_Code"] for r in excluded)
+    eligibility_decisions = Counter(r["Final_Decision"] for r in eligibility)
+
+    expected_categories = {
+        "META": 7,
+        "EXCL-A": 19,
+        "EXCL-B": 22,
+        "EXCL-C": 8,
+        "EXCL-D": 13,
+        "EXCL-F": 6,
+        "INC-CORE": 78,
+        "INC-BM": 10,
+        "INC-CTX": 5,
+    }
+    expected_inc = {"INC-CORE": 78, "INC-BM": 10, "INC-CTX": 5}
+    expected_excl = {"EXCL-A": 19, "EXCL-B": 22, "EXCL-C": 8, "EXCL-D": 13, "EXCL-F": 6}
+
+    checks = [
+        (len(master) == 168, "master ledger has 168 rows"),
+        (len(included) == 93, "included ledger has 93 rows"),
+        (len(excluded) == 68, "excluded ledger has 68 rows"),
+        (len(eligibility) == 161, "eligibility ledger has 161 rows"),
+        (dict(categories) == expected_categories, "master category counts"),
+        (dict(inc_roles) == expected_inc, "included role counts"),
+        (dict(excl_codes) == expected_excl, "excluded code counts"),
+        (eligibility_decisions.get("INCLUDE") == 93, "eligibility includes 93"),
+        (eligibility_decisions.get("EXCLUDE") == 68, "eligibility excludes 68"),
+    ]
+
+    failures = [label for ok, label in checks if not ok]
+    if failures:
+        raise SystemExit("FAIL: " + "; ".join(failures))
+
+    print("PASS: 168 = 7 META + 68 excluded + 93 included; included split 78+10+5; exclusion split 19+22+8+13+6.")
+
+if __name__ == "__main__":
+    main()

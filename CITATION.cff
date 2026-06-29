@@ -1,12 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this PRISMA audit package, please cite it using the metadata below and replace the DOI after Zenodo archiving."
-title: "PRISMA Audit Package for a Systematic Review of Low-Resource AI-Generated Image Detection"
+message: "Please cite the repository release and the associated manuscript when using this PRISMA audit package."
+title: "AIGI PRISMA Audit Package: V19 Dual-Screening Release"
 authors:
   - family-names: Nyeem
     given-names: Hussain
 affiliation: "Military Institute of Science and Technology (MIST), Bangladesh"
 year: 2026
 type: dataset
-license: CC-BY-4.0
+version: "v19"
+license: "CC-BY-4.0"
 repository-code: "https://github.com/nyeem21/aigi-prisma-audit"
-doi: "https://doi.org/10.5281/zenodo.20915448"
+doi: "10.5281/zenodo.20915448"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20915448"
+    description: "Zenodo DOI for the public audit package."
+keywords:
+  - PRISMA
+  - systematic review
+  - AI-generated image detection
+  - low-resource detection
+  - dual screening

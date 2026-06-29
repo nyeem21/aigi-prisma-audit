@@ -1,0 +1,11 @@
+Case_ID,Record_ID,Boundary_Class,Issue,Resolution,Final_Decision,Final_Role_or_Exclusion,Timestamp_Normalized,Notes
+V19-B01,zhu2023genimage,D3,Benchmark vs method role,Retained as INC-BM because its primary function is generator coverage and dataset stress evidence.,INCLUDE,INC-BM,2026-06-14,Final code matches eligibility ledger.
+V19-B02,pellegrini2025aigenbench,D3,Ongoing benchmark vs detector paper,Retained as INC-BM because it supports benchmark stress and temporal evaluation claims.,INCLUDE,INC-BM,2026-06-15,Final code matches eligibility ledger.
+V19-B03,ho2020ddpm,D3,Generator context vs detector synthesis,Retained as INC-CTX: essential generator context outside method-level detector coding.,INCLUDE,INC-CTX,2026-06-16,Final code matches eligibility ledger.
+V19-B04,radford2021clip,D3,Foundation representation context,"Retained as INC-CTX: representation pretraining context, not a detector paper.",INCLUDE,INC-CTX,2026-06-17,Final code matches eligibility ledger.
+V19-B05,sha2023defake,D1,Detection plus attribution boundary,Final code follows EXCL-C because attribution/provenance emphasis prevents use as core passive-detector evidence.,EXCLUDE,EXCL-C,2026-06-18,Used only as attribution context if cited.
+V19-B06,wang2023did,D1,Origin attribution vs passive detection,"Final code follows EXCL-C; used only, if cited, as attribution context rather than included detector evidence.",EXCLUDE,EXCL-C,2026-06-19,Final code matches eligibility ledger.
+V19-B07,chandra2026deepfakeeval,D2,Multimodal benchmark boundary,Final code follows EXCL-D for strict still-image corpus; broader benchmark relevance is contextual only.,EXCLUDE,EXCL-D,2026-06-20,Final code matches eligibility ledger.
+V19-B08,liu2020gram,D2,Face-only / modality boundary,Final code follows EXCL-D; not used as claim-bearing general-scene AIGI evidence.,EXCLUDE,EXCL-D,2026-06-21,Final code matches eligibility ledger.
+V19-B09,farid2022deepfakes,D2,Survey/background boundary,"Final code follows EXCL-B; may support related-work positioning, not synthesis counts.",EXCLUDE,EXCL-B,2026-06-22,Final code matches eligibility ledger.
+V19-B10,zhang2019artifacts,D1,Pre-2020 artefact baseline,Final code follows EXCL-A; retained only as historical background if cited.,EXCLUDE,EXCL-A,2026-06-23,Final code matches eligibility ledger.
