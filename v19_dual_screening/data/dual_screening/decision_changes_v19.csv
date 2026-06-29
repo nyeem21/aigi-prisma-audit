@@ -1,0 +1,5 @@
+Change_ID,Boundary_Class,Change_Type,Count,Timestamp_Normalized,Notes
+CHG-01,Gate3/Gate4,Evidence/rationale updates,8,2026-06-24,"No PRISMA count change; role, rationale, and evidence notes updated during dual-reviewer reconciliation."
+CHG-02,PRISMA accounting,Count change,0,2026-06-25,Locked 68 excluded / 93 included retained.
+CHG-03,Repository packaging,File naming/path updates,,2026-06-26,V19 public release organised into separate PRISMA and dual-screening branches.
+CHG-04,Citation/ledger hygiene,Claim-bearing citation cleanup,,2026-06-28,Excluded and attribution-primary records are not used as included method evidence.

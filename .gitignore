@@ -1,11 +1,13 @@
 # LaTeX build outputs
 *.aux
 *.bbl
+*.bcf
 *.blg
 *.fdb_latexmk
 *.fls
 *.log
 *.out
+*.run.xml
 *.synctex.gz
 *.toc
 
@@ -17,5 +19,7 @@ Thumbs.db
 
 # Local/private scratch
 private/
+private_records/
+*_scratch.*
 *.tmp
 *.bak
